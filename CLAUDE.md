@@ -2,6 +2,8 @@
 
 Personal blog (l3co), built with Astro 7 and deployed statically to GitHub Pages. Content is in Portuguese (pt-BR). The repo is currently going through a visual theme migration (see `planning/` — `roadmap.md`, `decisions/`, `phases/` — for the full plan, decisions made, and phase-by-phase status). Consult and keep those docs current when continuing that kind of work.
 
+**The blog moved to https://ljinformatica.net/pt/blog/ (repo `l3co/ljinformatica`).** The deploy publishes only redirect pages, built by `scripts/build-redirects.mjs`; new posts go to the new repo. See `planning/decisions/decision-004-redirect-to-ljinformatica.md`.
+
 ## Development
 
 When starting the dev server, use background mode:
